@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+.venv/
+.venv_sim/
+*.mp4
+*.zip
+*.docx
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use CAD-Harness in your research, please cite the preprint below."
+type: software
+title: "CAD-Harness: An Agent-in-the-Loop Framework for Parametric CAD Design and Physical Verification"
+authors:
+  - family-names: "Chen"
+    given-names: "Zikeng"
+    orcid: "https://orcid.org/0009-0005-6062-8507"
+    affiliation: "School of Computer Science and Engineering, South China University of Technology"
+  - family-names: "Lai"
+    given-names: "Xiaozheng"
+    orcid: "https://orcid.org/0000-0002-3850-0057"
+    affiliation: "School of Computer Science and Engineering, South China University of Technology"
+  - family-names: "Young Zhang"
+    given-names: "Armando Jose"
+    orcid: "https://orcid.org/0000-0003-0553-0230"
+    affiliation: "School of Computer Science and Engineering, South China University of Technology"
+  - family-names: "Zhang"
+    given-names: "Xiaoming"
+    affiliation: "Danzao Central Primary School, Nanhai District, Foshan"
+repository-code: "https://github.com/chenzikeng/CAD-Harness"
+license: MIT
+preferred-citation:
+  type: article
+  title: "CAD-Harness: An Agent-in-the-Loop Framework for Parametric CAD Design and Physical Verification"
+  authors:
+    - family-names: "Chen"
+      given-names: "Zikeng"
+      orcid: "https://orcid.org/0009-0005-6062-8507"
+    - family-names: "Lai"
+      given-names: "Xiaozheng"
+      orcid: "https://orcid.org/0000-0002-3850-0057"
+    - family-names: "Young Zhang"
+      given-names: "Armando Jose"
+      orcid: "https://orcid.org/0000-0003-0553-0230"
+    - family-names: "Zhang"
+      given-names: "Xiaoming"
+  journal: "Research Square"
+  year: 2026
+  month: 12
+  doi: "10.21203/rs.3.rs-12244098/v1"
+  url: "https://doi.org/10.21203/rs.3.rs-12244098/v1"
